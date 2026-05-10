@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Samsung A56 ve tüm mobil cihazlar için viewport ayarı -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Seni Özledim</title>
+    <meta name="description" content="Sana özel, kalbimden gelen bir anı sayfası.">
+    <!-- Google Fonts: Dancing Script (başlıklar) + Poppins (gövde) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===================== -->
+    <!-- Arka Plan Gradyanı    -->
+    <!-- ===================== -->
+    <div class="bg-gradient"></div>
+
+    <!-- Köşe Kalpleri (Gradyanı bozmayan, ince) -->
+    <span class="corner-heart top-left" aria-hidden="true">💙</span>
+    <span class="corner-heart bottom-right" aria-hidden="true">💙</span>
+
+    <!-- =============================== -->
+    <!-- EKRAN 1: ŞİFRELİ GİRİŞ KAPISI  -->
+    <!-- =============================== -->
+    <section id="login-screen" class="screen active" aria-label="Giriş Ekranı">
+        <div class="login-card">
+            <!-- Üst ince dekorasyon çizgisi -->
+            <div class="login-deco-line"></div>
+
+            <p class="login-eyebrow">Sana Özel</p>
+            <h1 class="login-title">
+                Her şeyin başladığı o tarihi<br>ve kalbimin rengini<br>hatırlıyor musun?
+            </h1>
+
+            <div class="login-form">
+                <!-- Şifre input alanı -->
+                <div class="input-wrapper" id="input-wrapper">
+                    <input type="password" id="password-input" placeholder="GG.AA.YYYY" autocomplete="off"
+                        spellcheck="false" aria-label="Şifre">
+                </div>
+                <!-- Hata mesajı -->
+                <p id="error-msg" class="error-msg" role="alert" aria-live="polite"></p>
+                <!-- Giriş butonu -->
+                <button id="login-btn" type="button">Giriş Yap</button>
+            </div>
+
+            <div class="login-deco-line"></div>
+        </div>
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- EKRAN 2: ANA ANI SAYFASI          -->
+    <!-- ================================= -->
+    <section id="main-screen" class="screen" aria-label="Anı Sayfası">
+
+        <!-- ——— HERO BÖLÜMÜ ——— -->
+        <div class="hero">
+            <p class="hero-eyebrow">Bir Anı Defterinden</p>
+            <h1 class="hero-title">Seni Özledim</h1>
+            <p class="hero-subtitle">(Bizim Hikayemiz)</p>
+            <div class="hero-divider">
+                <span></span><span class="divider-heart">💙</span><span></span>
+            </div>
+            <!-- Başlangıç hikayesi — nasıl başladık -->
+            <div class="hero-story reveal">
+                <p>
+                    Konuşuyorduk; bir anda konu <em>"Hoşlandığın biri mi var?"</em>a geldi.
+                    Sonra o konuyu değiştirdi, konuşmamız bitti. En son bir mesaj geldi:
+                    <strong>"Sensin bu arada."</strong> Sevgili olma sürecimiz böyle başladı.
+                    Ve ben o günden beri hep aynı şeyi düşünüyorum —
+                    ne güzel ki o soruyu sorduk.
+                </p>
+            </div>
+        </div>
+
+        <!-- ——— ANI ZEYTİN TÜNELİ ——— -->
+        <div class="timeline" role="list">
+
+            <!-- ——— ANI KARTI 1: İlk El Ele Tutuşma ——— -->
+            <article class="memory-card reveal" role="listitem">
+                <!-- Polaroid Fotoğraf Çerçevesi -->
+                <div class="polaroid">
+                    <div class="polaroid-photo">
+                        <img src="assets/card1_hands.png" alt="İlk el ele tutuşmamız" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Başlangıç ✦</p>
+                </div>
+                <!-- Metin Alanı -->
+                <div class="card-text">
+                    <span class="card-date">7 Eylül 2025</span>
+                    <h2 class="card-title">Ellerimiz Kenetlendiğinde...</h2>
+                    <p class="card-body">
+                        Ellerimizi ilk birleştirdiğimiz o anı hiç unutamıyorum. O hissettiğim sıcaklık,
+                        içimden kopan o sıcacık <em>"İşte bu!"</em> sesi... Kalbimin yerinden çıkacakmış
+                        gibi atması, o masum ve tarifsiz heyecan. Her şeyin başladığı o noktada
+                        parmaklarımız birbirine kilitlendiğinde, bu güzel yolculuğun en doğru anının
+                        içindeydim.
+                    </p>
+                </div>
+            </article>
+
+            <!-- ——— ANI KARTI 2: Doğum Günü ——— -->
+            <article class="memory-card card-reverse reveal" role="listitem">
+                <div class="polaroid">
+                    <div class="polaroid-photo">
+                        <img src="assets/card2_birthday.png" alt="Doğum günümüzde" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">İyi Ki Varsın ✦</p>
+                </div>
+                <div class="card-text">
+                    <span class="card-date">Senin Günün</span>
+                    <h2 class="card-title">Sen Güldüğünde...</h2>
+                    <p class="card-body">
+                        Senin varlığın, benim dünyamı güzelleştiren en kıymetli hediye.
+                        Hayatıma kattığın anlam ve kalbimi ısıtan o sevgin benim için her şeyden
+                        daha değerli. Yüzündeki o eşsiz gülümsemeyi korumak ve seni hep böyle mutlu
+                        görmek için elimden gelen her şeyi yaparım.
+                        Çünkü sen güldüğünde, benim dünyam aydınlanıyor.
+                    </p>
+                </div>
+            </article>
+
+            <!-- ——— ANI KARTI 3: Yüzük Taktığım An ——— -->
+            <article class="memory-card reveal" role="listitem">
+                <div class="polaroid">
+                    <div class="polaroid-photo">
+                        <img src="assets/card3_ring.png" alt="Yüzük taktığımız an" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Sözümüz ✦</p>
+                </div>
+                <div class="card-text">
+                    <span class="card-date">O Özel An</span>
+                    <h2 class="card-title">Bir Söz, Bir İmza...</h2>
+                    <p class="card-body">
+                        O yüzüğü incecik parmağına takarken kalbimden geçen sadakat duygusu
+                        o kadar derindi ki... Bu sıradan bir an ya da geçici bir heves değildi.
+                        Aramızdaki o güçlü bağın ciddiyeti, birbirimize verdiğimiz o görünmez sözün
+                        ta kendisiydi. Kalplerimizin birbirine mühürlendiği, sonsuzluğa atılmış
+                        en kalıcı imzaydı.
+                    </p>
+                </div>
+            </article>
+
+            <!-- ——— ANI KARTI 4: Son Piknik ——— -->
+            <article class="memory-card card-reverse reveal" role="listitem">
+                <div class="polaroid">
+                    <div class="polaroid-photo">
+                        <img src="assets/card4_picnic.png" alt="Son pikniğimiz" loading="lazy">
+                    </div>
+                    <p class="polaroid-caption">Huzurumuz ✦</p>
+                </div>
+                <div class="card-text">
+                    <span class="card-date">Yakın Geçmiş</span>
+                    <h2 class="card-title">Biz Beraberken...</h2>
+                    <p class="card-body">
+                        Birlikteyken her şeyin ne kadar güzel olduğunu
+                        bir kez daha hissettiğim o anlar. İçimdeki o hiç sönmeyen umut,
+                        <em>"Biz beraberken gerçekten çok güzeliz"</em> düşüncesiyle daha da büyüyor.
+                        Bu fotoğraf, geleceğe olan inancımın en güzel kanıtı.
+                    </p>
+                </div>
+            </article>
+
+        </div><!-- /timeline -->
+
+
+        <!-- ——— KAPANIŞ MESAJI (Barışma) ——— -->
+        <div class="closing-section reveal">
+            <div class="closing-deco">
+                <span></span><span>💙</span><span></span>
+            </div>
+            <div class="closing-box">
+                <p class="closing-text">
+                    Sen konuşmak istemesen de, bundan sonra bir daha hiç konuşmasak da...
+                    Sadece affet beni. Geçmişinde kötü bir anı olarak kalmak istemiyorum.
+                    Beni her şeyimle, en güzel halimizle ve iyi hatırlamanı istiyorum.
+                </p>
+                <p class="closing-signature">— her şeyimle, Ebuş</p>
+            </div>
+
+            <!-- Son buton -->
+            <button class="cta-btn" id="cta-btn" type="button" aria-label="İletişime geç">
+                <span class="cta-heart" aria-hidden="true">💙</span>
+                <span class="cta-label">Konuşalım Mı?</span>
+            </button>
+        </div>
+
+    </section><!-- /main-screen -->
+
+    <script src="script.js"></script>
+    <!-- Arka Plan Müziği: Müslüm Gürses - Affet -->
+    <audio id="muslum-baba" loop>
+        <source src="sarki.mp3" type="audio/mpeg">
+    </audio>
+</body>
+
+</html>
